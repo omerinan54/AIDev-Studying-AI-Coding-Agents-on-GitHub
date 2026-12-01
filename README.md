@@ -15,7 +15,7 @@
 > ## 📊 Data Studio Dashboard Görselleri
 
 <!-- Data Studio'dan "Bağlantıya sahip olan herkes görüntüleyebilir" linki aldıysanız buraya ekleyin: -->
- 🔗 **[Canlı İnteraktif Data Studio Raporunu Aç](https://datastudio.google.com/s/mx8J3X5uVks)** --> 
+ 🔗 **[Canlı İnteraktif Data Studio Raporunu Aç](https://datastudio.google.com/s/jlYblCbHgIE)** --> 
 
 ### ⭐ Öne Çıkan Sayfalar
 
