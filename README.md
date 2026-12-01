@@ -36,7 +36,7 @@
 
 | Sayfa 1: Kapak | Sayfa 4: Star, Süre ve Repo Analizi |
 | :---: | :---: |
-| ![Kapak](<img width="1438" height="1078" alt="01_kapak" src="https://github.com/user-attachments/assets/7cd5f80e-2f4c-454a-8d9d-ffe1af854318" />) | ![Star Süre Repo](assets/04_star_sure_repo.png) |
+| ![Kapak](assets/01_kapak.png) | ![Star Süre Repo](assets/04_star_sure_repo.png) |
 
 | Sayfa 5: Görev Tipi Karşılaştırması | Sayfa 6: Programlama Dilleri |
 | :---: | :---: |
