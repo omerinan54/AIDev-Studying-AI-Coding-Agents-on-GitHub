@@ -8,6 +8,8 @@
 
 > **AIDev v3** veri seti (**932.791 AI üretimli Pull Request**, **116.211 repository**, **18 Parquet / ~975 MB**, **1 Ağustos 2025'e kadar**) kullanılarak; yapay zekâ kodlama ajanlarının (`OpenAI_Codex`, `Claude_Code`, `Cursor`, `Devin`, `Copilot`) hangi koşullarda başarılı olduğunu, insan geliştiricilerle kıyaslamasını ve açılan bir PR'ın merge edilme olasılığını inceleyen uçtan uca veri mühendisliği, analitik ve makine öğrenmesi projesi.
 >
+
+
 > ## 📊 Data Studio Dashboard Görselleri
 
 <!-- Data Studio'dan "Bağlantıya sahip olan herkes görüntüleyebilir" linki aldıysanız buraya ekleyin: -->
