@@ -7,6 +7,49 @@
 ![Data Studio](https://img.shields.io/badge/Data_Studio-4285F4?style=for-the-badge&logo=looker&logoColor=white)
 
 > **AIDev v3** veri seti (**932.791 AI üretimli Pull Request**, **116.211 repository**, **18 Parquet / ~975 MB**, **1 Ağustos 2025'e kadar**) kullanılarak; yapay zekâ kodlama ajanlarının (`OpenAI_Codex`, `Claude_Code`, `Cursor`, `Devin`, `Copilot`) hangi koşullarda başarılı olduğunu, insan geliştiricilerle kıyaslamasını ve açılan bir PR'ın merge edilme olasılığını inceleyen uçtan uca veri mühendisliği, analitik ve makine öğrenmesi projesi.
+>
+> ## 📊 Data Studio Dashboard Görselleri
+
+<!-- Data Studio'dan "Bağlantıya sahip olan herkes görüntüleyebilir" linki aldıysanız buraya ekleyin: -->
+<!-- 🔗 **[Canlı İnteraktif Data Studio Raporunu Aç](DATA_STUDIO_LINKINIZ)** -->
+
+### ⭐ Öne Çıkan Sayfalar
+
+**Genel Bakış**
+![Genel Bakış](assets/02_genel_bakis.jpg)
+
+**AI Agent Karşılaştırması**
+![AI Agent Karşılaştırması](assets/03_agent_karsilastirma.jpg)
+
+**Makine Öğrenmesi Sonuçları ve Aksiyonlar**
+![ML Sonuçları](assets/12_ml_sonuclar.jpg)
+
+<details>
+<summary>📂 <b>Tüm 13 Dashboard Sayfasını Görüntülemek İçin Tıklayın</b></summary>
+
+<br>
+
+| Sayfa 1: Kapak | Sayfa 4: Star, Süre ve Repo Analizi |
+| :---: | :---: |
+| ![Kapak](assets/01_kapak.jpg) | ![Star Süre Repo](assets/04_star_sure_repo.jpg) |
+
+| Sayfa 5: Görev Tipi Karşılaştırması | Sayfa 6: Programlama Dilleri |
+| :---: | :---: |
+| ![Görev Tipi](assets/05_gorev_tipi.jpg) | ![Programlama Dilleri](assets/06_diller_performans.jpg) |
+
+| Sayfa 7: Dillere Göre Agent Performansı | Sayfa 8: Zaman İçindeki Trend & Outlier |
+| :---: | :---: |
+| ![Dillere Göre Agent](assets/07_diller_agent.jpg) | ![Zaman Trendi](assets/08_zaman_trendi.jpg) |
+
+| Sayfa 9: İnsan vs AI Karşılaştırması | Sayfa 10: Repo Popülerliği & Kabul Oranı |
+| :---: | :---: |
+| ![İnsan vs AI](assets/09_insan_vs_ai.jpg) | ![Popülerlik Kabul](assets/10_populerlik_kabul.jpg) |
+
+| Sayfa 11: İstatistiksel Testler | Sayfa 13: Kapanış |
+| :---: | :---: |
+| ![İstatistiksel Testler](assets/11_istatistiksel_testler.jpg) | ![Teşekkürler](assets/13_tesekkurler.jpg) |
+
+</details>
 
 ---
 
