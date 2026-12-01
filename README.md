@@ -20,13 +20,13 @@
 ### ⭐ Öne Çıkan Sayfalar
 
 **Genel Bakış**
-![Genel Bakış](assets/02_genel_bakis.jpg)
+![Genel Bakış](assets/02_genel_bakis.png)
 
 **AI Agent Karşılaştırması**
-![AI Agent Karşılaştırması](assets/03_agent_karsilastirma.jpg)
+![AI Agent Karşılaştırması](assets/03_agent_karsilastirma.png)
 
 **Makine Öğrenmesi Sonuçları ve Aksiyonlar**
-![ML Sonuçları](assets/12_ml_sonuclar.jpg)
+![ML Sonuçları](assets/12_ml_sonuclar.png)
 
 <details>
 <summary>📂 <b>Tüm 13 Dashboard Sayfasını Görüntülemek İçin Tıklayın</b></summary>
@@ -35,23 +35,23 @@
 
 | Sayfa 1: Kapak | Sayfa 4: Star, Süre ve Repo Analizi |
 | :---: | :---: |
-| ![Kapak](assets/01_kapak.jpg) | ![Star Süre Repo](assets/04_star_sure_repo.jpg) |
+| ![Kapak](assets/01_kapak.png) | ![Star Süre Repo](assets/04_star_sure_repo.png) |
 
 | Sayfa 5: Görev Tipi Karşılaştırması | Sayfa 6: Programlama Dilleri |
 | :---: | :---: |
-| ![Görev Tipi](assets/05_gorev_tipi.jpg) | ![Programlama Dilleri](assets/06_diller_performans.jpg) |
+| ![Görev Tipi](assets/05_gorev_tipi.png) | ![Programlama Dilleri](assets/06_diller_performans.png) |
 
 | Sayfa 7: Dillere Göre Agent Performansı | Sayfa 8: Zaman İçindeki Trend & Outlier |
 | :---: | :---: |
-| ![Dillere Göre Agent](assets/07_diller_agent.jpg) | ![Zaman Trendi](assets/08_zaman_trendi.jpg) |
+| ![Dillere Göre Agent](assets/07_diller_agent.png) | ![Zaman Trendi](assets/08_zaman_trendi.png) |
 
 | Sayfa 9: İnsan vs AI Karşılaştırması | Sayfa 10: Repo Popülerliği & Kabul Oranı |
 | :---: | :---: |
-| ![İnsan vs AI](assets/09_insan_vs_ai.jpg) | ![Popülerlik Kabul](assets/10_populerlik_kabul.jpg) |
+| ![İnsan vs AI](assets/09_insan_vs_ai.png) | ![Popülerlik Kabul](assets/10_populerlik_kabul.png) |
 
 | Sayfa 11: İstatistiksel Testler | Sayfa 13: Kapanış |
 | :---: | :---: |
-| ![İstatistiksel Testler](assets/11_istatistiksel_testler.jpg) | ![Teşekkürler](assets/13_tesekkurler.jpg) |
+| ![İstatistiksel Testler](assets/11_istatistiksel_testler.png) | ![Teşekkürler](assets/13_tesekkurler.png) |
 
 </details>
 
