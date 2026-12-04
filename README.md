@@ -253,6 +253,6 @@ PR açıldığı anda bilinen özelliklerle (zaman sızıntısı / data leakage 
 
 ## 👤 İletişim
 
-- **Geliştirici:** `Omer Faruk Inan`
-- **LinkedIn:** `www.linkedin.com/in/omerfarukinan`
-- **GitHub:** `https://github.com/omerinan54`
+- **Geliştirici:** Omer Faruk Inan
+- **GitHub:** [omerinan54](https://github.com/omerinan54)
+- **LinkedIn:** [omerfarukinan](https://www.linkedin.com/in/omerfarukinan)
